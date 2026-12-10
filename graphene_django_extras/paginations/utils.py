@@ -4,6 +4,7 @@
 This module provides utility functions for pagination validation and
 a generic pagination field class for reusable pagination logic.
 """
+
 from functools import partial
 
 from django.db import DatabaseError

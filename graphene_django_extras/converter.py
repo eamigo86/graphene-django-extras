@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """Django field to GraphQL type converters."""
+
 import re
 from collections import OrderedDict
 from functools import singledispatch

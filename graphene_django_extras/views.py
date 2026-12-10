@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """Enhanced GraphQL views with caching and authentication."""
+
 import hashlib
 from typing import TYPE_CHECKING, Any, Callable
 

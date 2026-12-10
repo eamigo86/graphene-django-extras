@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """GraphQL middleware for processing custom directives."""
+
 from graphql.type.directives import GraphQLIncludeDirective, GraphQLSkipDirective
 
 from .registry import get_global_registry

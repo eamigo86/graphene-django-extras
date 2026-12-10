@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """Tests for graphene_django_extras.views module."""
+
 import json
 from unittest.mock import patch
 

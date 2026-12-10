@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """Utility functions for Django-GraphQL integration."""
+
 import inspect
 import re
 from collections import OrderedDict

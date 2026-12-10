@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """Tests for graphene_django_extras.converter module."""
+
 from django.contrib.auth.models import User
 from django.db import models
 from django.test import TestCase

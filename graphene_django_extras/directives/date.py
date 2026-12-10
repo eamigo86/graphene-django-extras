@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """Date formatting GraphQL directive."""
+
 import time as t
 from datetime import date, datetime, time, timedelta
 
