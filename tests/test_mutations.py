@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """Tests for graphene_django_extras.mutation module."""
+
 from django.contrib.auth.models import User
 from django.test import RequestFactory, TestCase
 

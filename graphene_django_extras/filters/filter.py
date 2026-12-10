@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """Custom FilterSet classes and utilities for GraphQL filtering."""
+
 from django_filters.filterset import (
     FILTER_FOR_DBFIELD_DEFAULTS,
     BaseFilterSet,

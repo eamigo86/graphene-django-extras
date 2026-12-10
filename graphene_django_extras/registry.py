@@ -4,6 +4,7 @@
 This module provides a central registry for managing GraphQL types,
 input types, and directives in the graphene-django-extras package.
 """
+
 from graphene.utils.str_converters import to_camel_case
 
 

@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """Number manipulation GraphQL directives."""
+
 import math
 
 from graphql import GraphQLString

@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """GraphQL Django Extras - Additional tools and utilities for graphene-django."""
+
 from graphene.pyutils.version import get_version
 
 from .directives import all_directives
@@ -19,7 +20,7 @@ from .types import (
     DjangoSerializerType,
 )
 
-VERSION = (0, 4, 9, "final", "")
+VERSION = (1, 1, 1, "final", "")
 
 __version__ = get_version(VERSION)
 

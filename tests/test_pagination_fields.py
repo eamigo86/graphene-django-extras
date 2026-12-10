@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """Tests for graphene_django_extras.paginations.fields module."""
+
 from django.test import TestCase
 
 import graphene

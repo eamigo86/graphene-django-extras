@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """Custom GraphQL fields for Django models with filtering and pagination support."""
+
 import operator
 from functools import partial
 

@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """String manipulation GraphQL directives."""
+
 import base64
 
 import six
