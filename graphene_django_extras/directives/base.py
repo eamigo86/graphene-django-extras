@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """Base classes for GraphQL directives."""
+
 from graphene.utils.str_converters import to_snake_case
 from graphql import DirectiveLocation, GraphQLDirective
 

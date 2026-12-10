@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """Tests for graphene_django_extras.middleware module."""
+
 from unittest.mock import Mock, patch
 
 from django.test import TestCase

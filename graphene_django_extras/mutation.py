@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """Django Serializer-based GraphQL mutations."""
+
 from collections import OrderedDict
 
 from graphene import ID, Argument, Boolean, Field, List, ObjectType

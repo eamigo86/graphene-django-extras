@@ -4,6 +4,7 @@
 This module provides configuration management for the graphene-django-extras
 package, including pagination, caching, and other global settings.
 """
+
 from django.conf import settings
 from django.test.signals import setting_changed
 

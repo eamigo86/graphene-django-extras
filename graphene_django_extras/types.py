@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """GraphQL type definitions for Django models and serializers."""
+
 from collections import OrderedDict
 
 from django.db.models import QuerySet

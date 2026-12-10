@@ -4,6 +4,7 @@
 This module provides various pagination implementations that can be used
 with GraphQL fields to paginate query results.
 """
+
 from math import fabs
 
 from graphene import Int, NonNull, String

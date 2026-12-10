@@ -4,6 +4,7 @@
 This module provides various pagination field classes that handle different
 pagination strategies including limit/offset, page-based, and cursor-based pagination.
 """
+
 from functools import partial
 from math import fabs
 

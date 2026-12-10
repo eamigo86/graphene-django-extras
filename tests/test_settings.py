@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """Tests for graphene_django_extras.settings module."""
+
 from django.test import TestCase, override_settings
 
 from graphene_django_extras.settings import graphql_api_settings

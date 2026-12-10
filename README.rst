@@ -1,6 +1,13 @@
 Graphene-Django-Extras
 ======================
 
+.. warning::
+
+   **This project is deprecated and no longer maintained.** It has been rewritten
+   and renamed to `django-graphex <https://pypi.org/project/django-graphex/>`_.
+   To move your project, follow the
+   `migration guide <https://github.com/eamigo86/django-graphex/blob/main/docs/migration.md>`_.
+
 |coverage-status| |python-support| |license| |code-style| |pypi-downloads|
 
 This package adds some extra functionalities to graphene-django to facilitate the graphql use without Relay:

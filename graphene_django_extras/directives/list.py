@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """List manipulation GraphQL directives."""
+
 import random
 
 from graphql import GraphQLArgument, GraphQLInt, GraphQLNonNull

@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """Enhanced GraphQL views with caching and authentication."""
+
 import hashlib
 from typing import TYPE_CHECKING, Any, Callable
 
@@ -209,11 +210,15 @@ class AuthenticatedGraphQLView(ExtraGraphQLView):
     @classmethod
     def as_view(cls, *args, **kwargs):
         """Create authenticated view with DRF decorators."""
-        view = super(AuthenticatedGraphQLView, cls).as_view(*args, **kwargs)
-        view = permission_classes((IsAuthenticated,))(view)
-        view = authentication_classes(api_settings.DEFAULT_AUTHENTICATION_CLASSES)(view)
-        view = throttle_classes(api_settings.DEFAULT_THROTTLE_CLASSES)(view)
-        view = api_view(["GET", "POST"])(view)
-        view = csrf_exempt(view)
+        graphql_view = super(AuthenticatedGraphQLView, cls).as_view(*args, **kwargs)
 
-        return view
+        # DRF 3.17+ rejects policy decorators on class-based views, so decorate a
+        # plain function that calls the view.
+        @api_view(["GET", "POST"])
+        @throttle_classes(api_settings.DEFAULT_THROTTLE_CLASSES)
+        @authentication_classes(api_settings.DEFAULT_AUTHENTICATION_CLASSES)
+        @permission_classes((IsAuthenticated,))
+        def view(request, *args, **kwargs):
+            return graphql_view(request, *args, **kwargs)
+
+        return csrf_exempt(view)

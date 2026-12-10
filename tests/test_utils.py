@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """Tests for graphene_django_extras.utils module."""
+
 from django.test import TestCase
 
 from graphene_django_extras.utils import (

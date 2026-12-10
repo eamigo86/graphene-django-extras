@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """Base types and utilities for graphene-django-extras."""
+
 from __future__ import absolute_import
 
 import binascii
