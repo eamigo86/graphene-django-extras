@@ -20,9 +20,7 @@ on:
         - pypi
 
 permissions:
-  contents: write
-  packages: write
-  pull-requests: read
+  contents: read
 
 jobs:
   test:
@@ -236,6 +234,9 @@ jobs:
       (github.event_name == 'workflow_dispatch')
     environment:
       name: ${{ (github.ref == 'refs/heads/master' && github.event_name == 'push') && 'production' || 'staging' }}
+    # Pushes the release tag.
+    permissions:
+      contents: write
 
     steps:
     - name: Checkout code
@@ -329,6 +330,9 @@ jobs:
       needs.publish.result == 'success' &&
       ((github.event_name == 'push' && github.ref == 'refs/heads/master') ||
        (github.event_name == 'workflow_dispatch' && github.event.inputs.repository == 'pypi'))
+    # Creates the GitHub Release.
+    permissions:
+      contents: write
 
     steps:
     - name: Checkout code
